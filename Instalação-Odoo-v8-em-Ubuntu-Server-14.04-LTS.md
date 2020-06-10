@@ -340,7 +340,6 @@ _Demais módulos e dependências serão instalados automaticamente._
 1. * * * Manifesto Destinatário NFe
 
 
-
 - Após todos marcados, clique no botão [Mais], localizado na parte superior da tela de módulos locais e escolha a opção “Instale o módulo de imediato”.
 
 A instalação de todos os módulos num mesmo momento, busca evitar o problema de dependências não instaladas.
