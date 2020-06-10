@@ -1,4 +1,3 @@
-# Instalando o Odoo 12 com a localização brasileira
 
 ## Introdução
 
