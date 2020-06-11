@@ -4,9 +4,9 @@ Instalação do Odoo
 Pré requisitos:
 ---------------
 
-1. - Para se desenvolver Odoo, é recomendável ambiente GNU/Linux;
-2. - Utilizar as versões suportadas pela Odoo SA, para o Odoo 12, Debian Stretch ou **Ubuntu 18.04 LTS** [1]
-3. - Conta no github: https://github.com
+1. Para se desenvolver Odoo, é recomendável ambiente GNU/Linux;
+2. Utilizar as versões suportadas pela Odoo SA, para o Odoo 12, Debian Stretch ou **Ubuntu 18.04 LTS** [1]
+3. Conta no github: https://github.com
 
 [1] https://www.odoo.com/documentation/12.0/
 
@@ -47,16 +47,12 @@ Múltiplos:
 Criação de um diretório para o seu projeto
 ------------------------------------------
 
-.. code-block:: shell
-
     sudo mkdir ~/Projects/odoo12/ -p
     cd ~/Projects/odoo12
 
 
 Iniciando o Controle de versão
 ------------------------------
-
-.. code-block:: shell
 
     git init
     wget https://raw.githubusercontent.com/github/gitignore/master/Python.gitignore
