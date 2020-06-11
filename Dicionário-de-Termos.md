@@ -1,4 +1,4 @@
-| Texto Original | Texto Traduzido |
+| Termo Original | Termo Traduzido |
 | -------------- | --------------- |
 | Sale Order   | Pedido de Venda  |
 | Journal   | Diário  
