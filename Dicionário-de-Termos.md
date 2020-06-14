@@ -4,3 +4,5 @@
 | Journal   | Diário  
 | Tag | Marcador |
 | Payment Term | Condição de Pagamento
+| Purchase Order | Pedido de Compra
+
