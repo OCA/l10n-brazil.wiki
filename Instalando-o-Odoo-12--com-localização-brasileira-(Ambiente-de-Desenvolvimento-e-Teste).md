@@ -90,7 +90,7 @@ Agora vamos adicionar os demais sub-módulos necessários na versão 12.0
 	> git submodule add -b 12.0 https://github.com/oca/bank-payment
 	> git submodule add -b 12.0 https://github.com/oca/account-payment
 
-### Dependências
+### Dependências Python
 
 #### Virtualenv
 
