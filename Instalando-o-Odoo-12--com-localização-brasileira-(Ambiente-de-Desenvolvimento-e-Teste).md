@@ -94,11 +94,11 @@ Agora vamos adicionar os demais sub-módulos necessários na versão 12.0
 
 #### Virtualenv
 
-A partir de agora você pode optar por utilizar o virtualenv para ter as todas as bibliotecas python separadas do teu ambiente e de outros projetos. Caso você não queria utilizar o virtualenv pode pular este trecho e partir direto para a instalação das bibliotecas.
+A partir de agora você pode optar por utilizar o virtualenv para ter as todas as bibliotecas python separadas do teu ambiente e de outros projetos. Caso você não queria utilizar o virtualenv pode pular este trecho e partir direto para a instalação das dependências.
 
 - Python virtual environments, ou **virtualenv** são ambientes de trabalhos python isolados.
 - Permitem aos desenvolvedores trabalharem com diferentes versões de bibliotecas python instaladas.
-- É possivel criar quantos ambientes forem precisos;
+- É possível criar quantos ambientes forem precisos;
 
 `Documentação oficial <https://virtualenv.pypa.io/en/stable/>`_
 
@@ -110,7 +110,7 @@ Obs. Para sair do virtualenv (não faça isso agora):
 
 	> deactivate
 
-#### Instalação das dependencias. 
+#### Instalação das dependências. 
 
 	> python3 -m pip install -r ./core/requirements.txt
 	> python3 -m pip install -r ./oca/l10n-brazil/requirements.txt
