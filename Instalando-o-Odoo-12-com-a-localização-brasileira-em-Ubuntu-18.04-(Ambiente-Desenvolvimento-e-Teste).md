@@ -33,6 +33,20 @@ Instale as bibliotecas Python necessárias para o Odoo:
 
 	> sudo apt-get install -y wget git gnupg gnupg1 gnupg2pkg-configpython3 python3-devpython3-pippython3-lxmlpython3-suds build-essentialldap-utils libssl-dev libxslt1-dev libsasl2-devlibxmlsec1-devlibxml2-devlibldap2-devlibsnmp-devlibffi-devlibevent-devlibpq-devlibpng-devlibjpeg-devlibfreetype6-devzlib1g-devfonts-symbolatexlive-fonts-extra xfonts-75dpixfonts-base default-jreurelibreoffice-java-commonlibreoffice-writernode-clean-cssnode-lessnpmlibcups2-dev
 
+### Instalação WKHTMLtoPDF
+
+Para a instalação do WKHTMLtoPDF, necessário para geração dos arquivos PDF, deve-se escolher o download de acordo com o sistema operacional e arquitetura de seu sistema em http://wkhtmltopdf.org/downloads.html ou em http://download.gna.org/wkhtmltopdf/0.12/ . No nosso caso, o sistema operacional é Ubuntu 18.04 (bionic) e a arquitetura é 64 bits. No momento, somente a versão 0.12.5 está funcional.
+
+	> cd /tmp
+
+	> sudo wget https://downloads.wkhtmltopdf.org/0.12/0.12.5/wkhtmltox_0.12.5-1.bionic_amd64.deb
+
+	> sudo dpkg -i wkhtmltox_0.12.5-1.bionic_amd64.deb
+
+Confira a versão do wkhtmltopdf, digitando o seguinte comando no terminal:
+
+	> wkhtmltopdf –version   # Se a versão for 0.12.5, está correta.
+
 ## Instalação e Configuração PostgreSQL
 
 ### Instalação do PostgreSQL
