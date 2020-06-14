@@ -115,7 +115,28 @@ Obs. Para sair do virtualenv (não faça isso agora):
 	> python3 -m pip install -r ./core/requirements.txt
 	> python3 -m pip install -r ./oca/l10n-brazil/requirements.txt
 
-## Rodando o Odoo
+## Executando o Odoo
+
+	> ./core/odoo-bin -c odoo.conf --save --stop-after-init
+
+Agora edite o arquivo odoo.conf e adicione os módulos OCA.
+
+	> nano odoo.conf
+
+Substitua a linha addons_path conforme descrito abaixo: 
+
+    addons_path = ./core/odoo/addons,
+    ./core/addons,
+    ./oca/l10n-brazil,
+    ./oca/currency,
+    ./oca/bank-payment,
+    ./oca/account-payment
+
+Pronto, agora execute o odoo
+
+	> ./odoo-bin -c odoo.conf
+
+Acesso o link `http://localhost:8069`
 
 ...
 
