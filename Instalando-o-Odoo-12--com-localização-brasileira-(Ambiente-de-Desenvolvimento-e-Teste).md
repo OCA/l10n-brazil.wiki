@@ -134,7 +134,7 @@ Substitua a linha addons_path conforme descrito abaixo:
 
 Pronto, agora execute o odoo
 
-	> ./odoo-bin -c odoo.conf
+	> ./core/odoo-bin -c odoo.conf
 
 Acesso o link `http://localhost:8069`
 
