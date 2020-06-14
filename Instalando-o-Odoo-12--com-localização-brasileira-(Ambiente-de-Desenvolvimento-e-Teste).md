@@ -68,14 +68,27 @@ Escolha um diretório onde será feito a instalação do ambiente e crie o segui
 
 	> mkdir projeto
 	> cd projeto
+	> git init
 
-Iniciamos baixando o repositório OCA do Odoo na versão 12.0:
+### Odoo 
 
-	> git clone -b 12.0 https://github.com/oca/ocb.git odoo
+Iniciamos adicionando o sub-módulo Odoo na versão 12.0:
 
-Agora vamos baixar o repositório da Localização Brasileira da OCA:
+	> git submodule add -b 12.0 https://github.com/oca/ocb.git core
 
-	> git clone -b 12.0 https://github.com/oca/l10n-brazil
+### Localização
+Agora vamos adicionar o sub-módulo Localização Brasileira da OCA na versão 12.0:
+
+	> mkdir oca
+	> cd oca
+	> git submodule add -b 12.0 https://github.com/oca/l10n-brazil
+
+### Dependências OCA
+Agora vamos adicionar os demais sub-módulos necessários na versão 12.0
+
+	> git submodule add -b 12.0 https://github.com/oca/currency
+	> git submodule add -b 12.0 https://github.com/oca/bank-payment
+	> git submodule add -b 12.0 https://github.com/oca/account-payment
 
 ### Dependências
 ...
