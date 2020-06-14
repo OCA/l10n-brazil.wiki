@@ -31,7 +31,7 @@ Deve-se definir as configurações locais (Locale) do servidor. No terminal, exe
 
 Instale as bibliotecas Python necessárias para o Odoo:
 
-	> sudo apt-get install -y wget git gnupg gnupg1 gnupg2pkg-configpython3 python3-devpython3-pippython3-lxmlpython3-suds build-essentialldap-utils libssl-dev libxslt1-dev libsasl2-devlibxmlsec1-devlibxml2-devlibldap2-devlibsnmp-devlibffi-devlibevent-devlibpq-devlibpng-devlibjpeg-devlibfreetype6-devzlib1g-devfonts-symbolatexlive-fonts-extra xfonts-75dpixfonts-base default-jreurelibreoffice-java-commonlibreoffice-writernode-clean-cssnode-lessnpmlibcups2-dev
+	> sudo apt-get install -y wget git gnupg gnupg1 gnupg2pkg-configpython3 python3-devpython3-pippython3-lxmlpython3-suds build-essentialldap-utils libssl-dev libxslt1-dev libsasl2-devlibxmlsec1-devlibxml2-devlibldap2-devlibsnmp-devlibffi-devlibevent-devlibpq-devlibpng-devlibjpeg-devlibfreetype6-devzlib1g-devfonts-symbolatexlive-fonts-extra xfonts-75dpixfonts-base default-jreurelibreoffice-java-commonlibreoffice-writernode-clean-cssnode-lessnpmlibcups2-dev virtualenv
 
 ### Instalação WKHTMLtoPDF
 
@@ -91,8 +91,29 @@ Agora vamos adicionar os demais sub-módulos necessários na versão 12.0
 	> git submodule add -b 12.0 https://github.com/oca/account-payment
 
 ### Dependências
-...
 
+#### Virtualenv
+
+A partir de agora você pode optar por utilizar o virtualenv para ter as todas as bibliotecas python separadas do teu ambiente e de outros projetos. Caso você não queria utilizar o virtualenv pode pular este trecho e partir direto para a instalação das bibliotecas.
+
+- Python virtual environments, ou **virtualenv** são ambientes de trabalhos python isolados.
+- Permitem aos desenvolvedores trabalharem com diferentes versões de bibliotecas python instaladas.
+- É possivel criar quantos ambientes forem precisos;
+
+`Documentação oficial <https://virtualenv.pypa.io/en/stable/>`_
+
+	> cd ..
+	> virtualenv venv --python=python3
+	> source /venv/bin/activate
+  
+Obs. Para sair do virtualenv (não faça isso agora):
+
+	> deactivate
+
+#### Instalação das dependencias. 
+
+	> python3 -m pip install -r ./core/requirements.txt
+	> python3 -m pip install -r ./oca/l10n-brazil/requirements.txt
 
 ## Rodando o Odoo
 
