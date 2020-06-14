@@ -94,7 +94,7 @@ Agora vamos adicionar os demais sub-módulos necessários na versão 12.0
 
 #### Virtualenv
 
-A partir de agora você pode optar por utilizar o virtualenv para ter as todas as bibliotecas python separadas do teu ambiente e de outros projetos. Caso você não queria utilizar o virtualenv pode pular este trecho e partir direto para a instalação das dependências.
+A partir de agora você pode optar por utilizar o virtualenv para ter as todas as bibliotecas python separadas do teu ambiente e de outros projetos. Caso você não queria utilizar o virtualenv pode pular este trecho e partir direto para a [instalação das dependências](https://github.com/OCA/l10n-brazil/wiki/Instalando-o-Odoo-12--com-localiza%C3%A7%C3%A3o-brasileira-(Ambiente-de-Desenvolvimento-e-Teste)#instala%C3%A7%C3%A3o-das-depend%C3%AAncias)
 
 - Python virtual environments, ou **virtualenv** são ambientes de trabalhos python isolados.
 - Permitem aos desenvolvedores trabalharem com diferentes versões de bibliotecas python instaladas.
