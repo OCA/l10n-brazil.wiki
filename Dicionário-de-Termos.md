@@ -8,3 +8,4 @@
 | Picking | Separação |
 | Picking List | Lista de Separação |
 | Trigger | Gatilho |
+| Issue | Incidência |
