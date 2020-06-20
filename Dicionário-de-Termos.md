@@ -15,3 +15,4 @@
 | Team | Equipe |
 | Status | Status |
 | Notes | Observações |
+| Draft | Rascunho |
