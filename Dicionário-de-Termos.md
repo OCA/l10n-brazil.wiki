@@ -7,4 +7,4 @@
 | Purchase Order | Pedido de Compra |
 | Picking | Separação |
 | Picking List | Lista de Separação |
-| Trigger | Gatilho
+| Trigger | Gatilho |
