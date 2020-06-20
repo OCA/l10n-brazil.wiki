@@ -13,4 +13,4 @@
 | State | Situação |
 | State | Estado (contexto endereço) |
 | Team | Equipe |
-
+| Status | Status |
