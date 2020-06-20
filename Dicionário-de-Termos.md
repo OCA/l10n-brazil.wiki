@@ -8,7 +8,7 @@
 | Picking | Separação |
 | Picking List | Lista de Separação |
 | Trigger | Gatilho |
-| Issue | Incidência |
+| Issue | Ocorrência |
 | Stage | Estágio |
 | State | Situação |
 | State | Estado (contexto endereço) |
