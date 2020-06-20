@@ -16,3 +16,4 @@
 | Status | Status |
 | Notes | Observações |
 | Draft | Rascunho |
+| Summary | Resumo |
