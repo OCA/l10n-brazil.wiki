@@ -1,4 +1,4 @@
-## Siglas não devem ser traduzidas.
+### Siglas não devem ser traduzidas.
 
 
 | Termo Original | Termo Traduzido |
