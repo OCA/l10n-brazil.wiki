@@ -1,6 +1,6 @@
 ## Orientações Gerais
 
-### Siglas não devem ser traduzidas.
+**Siglas** não devem ser traduzidas.
 
 ## Dicionário de Termos
 
