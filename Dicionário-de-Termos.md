@@ -1,3 +1,6 @@
+## Siglas não devem ser traduzidas.
+
+
 | Termo Original | Termo Traduzido |
 | -------------- | --------------- |
 | Sale Order   | Pedido de Venda  |
