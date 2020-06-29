@@ -1,5 +1,8 @@
+## Orientações Gerais
+
 ### Siglas não devem ser traduzidas.
 
+## Dicionário de Termos
 
 | Termo Original | Termo Traduzido |
 | -------------- | --------------- |
