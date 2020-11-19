@@ -18,5 +18,10 @@ Setup da Localização Brasileira:
 * [Empresa lucro pressumido](lucro-presumido)
 * [Empresa Simples Nacional](simples-nacional)
 
+Emissão de Documentos Eletrônicos
+* [NFE](nfe)
+* [NFS](nfs)
+
+
 
 
