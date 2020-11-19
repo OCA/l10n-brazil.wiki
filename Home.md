@@ -12,3 +12,11 @@ Setup do Ambiente de desenvolvimento:
 * [Iniciando Odoo pela Primeira vez / Criando um novo banco de dados](iniciando-odoo-pela-primeira-vez-criando-um-novo-banco-de-dados)
 * [Instalando módulos de outros repositórios / adicionando a localização brasileira](adicionando-outros-repositorios-localizacao-brasileira)
 * [Instalação do PostgreSQL](instalacao-pg-admin-4)
+
+Setup da Localização Brasileira:
+* [Configuração FISCAL](configuracao-fiscal)
+* [Empresa lucro pressumido](lucro-presumido)
+* [Empresa Simples Nacional](simples-nacional)
+
+
+
