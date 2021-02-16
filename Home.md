@@ -15,9 +15,6 @@ Setup do Ambiente de desenvolvimento:
 
 Setup da Localização Brasileira:
 * [Configuração FISCAL](configuracao-fiscal)
-
-Tradução Odoo
-* [Dicionário de Termos] (Dicionário-de-Termos)
 * [Empresa lucro pressumido](lucro-presumido)
 * [Empresa Simples Nacional](simples-nacional)
 
@@ -25,6 +22,8 @@ Emissão de Documentos Eletrônicos
 * [NFE](nfe)
 * [NFS](nfs)
 
+Tradução Odoo
+* [Dicionário de Termos](Dicionário-de-Termos)
 
 
 
