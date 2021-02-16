@@ -23,3 +23,4 @@
 | Notes | Observações |
 | Draft | Rascunho |
 | Summary | Resumo |
+| Display Name | Nome exibido |
