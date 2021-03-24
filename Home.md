@@ -10,13 +10,7 @@ Setup do Ambiente de desenvolvimento:
 * [Instalar Odoo no Ubuntu](https://github.com/OCA/l10n-brazil/wiki/Instala%C3%A7%C3%A3o-Odoo-v8-em-Ubuntu-Server-14.04-LTS)
 * [Instalação do Odoo através dos fontes no Ubuntu 18.04 Desktop](instalacao-odoo-ambiente-de-desenvolvimento-fontes-ubuntu-18-04)
 
-Setup da Localização Brasileira:
-* [Configuração FISCAL](configuracao-fiscal)
-* [Empresa lucro pressumido](lucro-presumido)
-* [Empresa Simples Nacional](simples-nacional)
-
 Emissão de Documentos Eletrônicos
-* [NF-e](nfe)
 * [NFS-e](nfse)
 
 Tradução Odoo
