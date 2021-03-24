@@ -19,8 +19,8 @@ Setup da Localização Brasileira:
 * [Empresa Simples Nacional](simples-nacional)
 
 Emissão de Documentos Eletrônicos
-* [NFE](nfe)
-* [NFS](nfs)
+* [NF-e](nfe)
+* [NFS-e](nfse)
 
 Tradução Odoo
 * [Dicionário de Termos](Dicionário-de-Termos)
