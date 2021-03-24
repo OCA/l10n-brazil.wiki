@@ -5,51 +5,52 @@ Se possível, sempre adicione um Pull Request quando criar uma tarefa ou bug (Gi
 
 Se depois você criar um Pull Request resolvendo o problema, não se esqueça de referenciar o problema original no seu Pull Request (ex: "Este patch corrige o problema #42").
 
-Quando reportar um bug ou criar um Pull Request, por favor use a seguinte estrutura:
+Quando reportar um bug crie uma Issue e quando for submeter uma correção ou adicionar melhorias você deve criar uma Pull Request.
+
+Quando criar uma Issue relacionada a um BUG, por favor use a seguinte estrutura:
+
+
+**Título da Issue**
+```
+
+[12.0][BUG]Campo quantidade é ignorado em um pedido de venda
 
 ```
-**Campo quantidade é ignorado em um pedido de venda**
 
-Versões com problema:
- 
- - 7.0 e acima
- 
+**Descrição da Issue**
+```
+
 Passos para reproduzir:
- 
- 1. criar um novo pedido de venda
- 2. adicione uma linha com o produto 'Serviço', 
+  
+1. criar um novo pedido de venda
+2. adicione uma linha com o produto 'Serviço', 
 quantidade 2, preço unitário 10,00
- 3. valide o pedido de venda
+3. valide o pedido de venda
  
-Resultado atual*:
+Resultado atual:
+  
+- Preço total de 10,00
  
- - Preço total de 10,00
- 
-Resultado esperado*:
- 
- - Preço total de 20,00 (2 * 10 = 20)
-```
+Resultado esperado:
+  
+  - Preço total de 20,00 (2 * 10 = 20)
 
+```
 *se puder adicionar imagens melhor
 
+**TAGs recomendas na criação de uma Issue**
+* BUG para problemas,
+* RFC para solicitações de mudança,
+* Q&A para dúvidas.
 
-Contra qual versão eu devo submeter meu patch?
-----------------------------------------------
 
-Correções feitas nas branchs suportadas (atualmente **7.0**, **8.0** ) serão automaticamente transferidas paras o branchs superiores (develop). Não é necessário criar um Pull Request para a versão master se já foi criado para a versão 8.0 ou 7.0 por exemplo.
-
-![Submitting against the right version](https://raw.githubusercontent.com/odoo/odoo/master/doc/_static/pull-request-version.png)
-
-* **`l10n-brazil/develop`** para:
-  * mudanças na API
-  * mudanças que exijam modificação na estrutura do banco de dados (ex: novos campos) 
-  * novas funcionalidades
-* **`l10n-brazil/X.0`** (última versão estável, atualmente **7.0**) para:
-  * correção de bugs que não violem a politica da versão estável (veja [abaixo](#what-does-stable-mean))
+Para qual versão eu devo submeter minha Pull Request?
+-----------------------------------------------------
+As PRs devem ser submetidas para branch da versão do Odoo para o qual a correção se destina (12.0, 13.0, 14.0 ou superior)
 
 
 O que "estável" significa?
-------------------------
+--------------------------
 Mudanças na versão estável devem respeitar estas orientações:
 * Manter alterações ao mínimo: correções estáveis deve ter uma boa relação de valor / risco. Se o risco é muito alto ou um valor muito baixo, não devem ser incorporada na versão estável (devem ser na develop)
 * Nenhuma "melhoria" (técnico ou funcional) deve ser feito na estável, eles apresentam uma relação de muito baixo valor / risco.
