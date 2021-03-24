@@ -1,12 +1,13 @@
-Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial:
+Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA:
 
-* [Instalar Odoo no Ubuntu](https://github.com/OCA/l10n-brazil/wiki/Instala%C3%A7%C3%A3o-Odoo-v8-em-Ubuntu-Server-14.04-LTS)
-* [Buscando informações](Buscando-informações)
-* [[Contribuindo-com-o-Projeto]]
+* [O que é a OCA](https://github.com/OCA/odoo-community.org/blob/master/the-association/About-us.rst)
 * [Como Contribuir](https://github.com/OCA/l10n-brazil/blob/12.0/CONTRIBUTING.md)
-* [Dependências](https://github.com/OCA/l10n-brazil/wiki/Depend%C3%AAncias-v8-v10)
+* [Contribuindo com o Projeto](Contribuindo-com-o-Projeto)
+* [Buscando informações](Buscando-informações)
 
 Setup do Ambiente de desenvolvimento:
+* [Dependências](https://github.com/OCA/l10n-brazil/wiki/Depend%C3%AAncias-v8-v10)
+* [Instalar Odoo no Ubuntu](https://github.com/OCA/l10n-brazil/wiki/Instala%C3%A7%C3%A3o-Odoo-v8-em-Ubuntu-Server-14.04-LTS)
 * [Instalação do PostgreSQL](instalacao-postgresql)
 * [Instalação do Odoo através dos fontes no Ubuntu 18.04 Desktop](instalacao-odoo-ambiente-de-desenvolvimento-fontes-ubuntu-18-04)
 * [Montando seu ambiente de desenvolvimento com PyCharm](configurando-ambiente-desenvolvimento-odoo-com-pycharm)
