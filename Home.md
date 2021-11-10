@@ -17,5 +17,8 @@ Emissão de Documentos Eletrônicos
 Tradução Odoo
 * [Dicionário de Termos](Dicionário-de-Termos)
 
+Git
+* https://github.com/PauloGoncalvesBH/treinamento-git
+* https://rogerdudler.github.io/git-guide/index.pt_BR.html
 
 
