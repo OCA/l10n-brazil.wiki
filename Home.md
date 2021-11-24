@@ -6,11 +6,18 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 * [Contribuindo com o Projeto](Contribuindo-com-o-Projeto)
 * [Buscando informações](Buscando-informações)
 
-## Setup do Ambiente de desenvolvimento
+## Setup do Ambiente de desenvolvimento via GIT
 * [Dependências](https://github.com/OCA/l10n-brazil/wiki/Depend%C3%AAncias-v8-v10)
-* [Instalação do Odoo 12.0 com a Localização Brasileira - (wiki não finalizada)](Instalando-o-Odoo-12--com-a-Localização-Brasileira)
 * [Instalar Odoo 8.0 no Ubuntu 14.04 LTS](https://github.com/OCA/l10n-brazil/wiki/Instala%C3%A7%C3%A3o-Odoo-v8-em-Ubuntu-Server-14.04-LTS)
 * [Instalação do Odoo através dos fontes no Ubuntu 18.04 Desktop](instalacao-odoo-ambiente-de-desenvolvimento-fontes-ubuntu-18-04)
+
+## Setup do Ambiente de desenvolvimento via TKL
+* [Instalação do Odoo v12](https://www.turnkeylinux.org/updates/new-turnkey-odoo-version-160)
+* [Instalação do Odoo v14](https://www.turnkeylinux.org/updates/new-turnkey-odoo-version-161)
+
+## Setup do Ambiente de desenvolvimente da localização Brasileira (l10n-brazil)
+* [Instalação do Odoo 12.0 com a Localização Brasileira - (wiki não finalizada)](Instalando-o-Odoo-12--com-a-Localização-Brasileira)
+
 
 ## Emissão de Documentos Eletrônicos
 * [NFS-e](nfse)
