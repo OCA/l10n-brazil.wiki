@@ -31,7 +31,8 @@ Deve-se definir as configurações locais (Locale) do servidor. No terminal, exe
 
 Instale as bibliotecas Python necessárias para o Odoo:
 
-	> sudo apt-get install -y wget git pkg-config gnupg gnupg1 gnupg2 pkg-config python3 python3-dev python3-pip python3-lxml python3-suds build-essential ldap-utils libssl-dev libxslt1-dev libsasl2-dev libxmlsec1-dev libxml2-dev libldap2-dev libsnmp-dev libffi-dev libevent-dev libpq-dev libpng-dev libjpeg-dev libfreetype6-dev zlib1g-dev fonts-symbola texlive-fonts-extra xfonts-75dpi xfonts-base default-jre ure 
+	> sudo apt-get install -y wget git pkg-config xmlsec1 libxml2-dev libxmlsec1-dev libxmlsec1-openssl
+gnupg gnupg1 gnupg2 pkg-config python3 python3-dev python3-pip python3-lxml python3-suds build-essential ldap-utils libssl-dev libxslt1-dev libsasl2-dev libxmlsec1-dev libxml2-dev libldap2-dev libsnmp-dev libffi-dev libevent-dev libpq-dev libpng-dev libjpeg-dev libfreetype6-dev zlib1g-dev fonts-symbola texlive-fonts-extra xfonts-75dpi xfonts-base default-jre ure 
 libreoffice-java-common libreoffice-writer node-clean-css node-less npm libcups2-dev virtualenv
 
 ### Instalação WKHTMLtoPDF
