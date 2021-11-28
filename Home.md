@@ -32,7 +32,7 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 
 ## Migração de Versão
 * [Migração para versão 13.0](https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-13.0)
-* [MIgração para versão 14.0](https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-14.0)
+* [Migração para versão 14.0](https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-14.0)
 
 ## Emissão de Documentos Eletrônicos
 * [NFS-e](nfse)
