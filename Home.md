@@ -30,5 +30,9 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 * https://github.com/PauloGoncalvesBH/treinamento-git
 * https://rogerdudler.github.io/git-guide/index.pt_BR.html
 
+## Migração de Versão
+* [Migration to version 13.0](https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-13.0)
+* [Migration to version 14.0](https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-14.0)
+
 ## Emissão de Documentos Eletrônicos
 * [NFS-e](nfse)
