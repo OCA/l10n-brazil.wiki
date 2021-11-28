@@ -19,10 +19,6 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 ## Setup do Ambiente de desenvolvimente da localização Brasileira (l10n-brazil)
 * [Instalação do Odoo 12.0 com a Localização Brasileira - (wiki não finalizada)](Instalando-o-Odoo-12--com-a-Localização-Brasileira)
 
-
-## Emissão de Documentos Eletrônicos
-* [NFS-e](nfse)
-
 ## Tradução Odoo
 * [Dicionário de Termos](Dicionário-de-Termos)
 
@@ -34,4 +30,5 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 * https://github.com/PauloGoncalvesBH/treinamento-git
 * https://rogerdudler.github.io/git-guide/index.pt_BR.html
 
-
+## Emissão de Documentos Eletrônicos
+* [NFS-e](nfse)
