@@ -26,6 +26,10 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 ## Tradução Odoo
 * [Dicionário de Termos](Dicionário-de-Termos)
 
+## Ferramentas para Desenvolvedores
+* [bobtemplates](https://github.com/acsone/bobtemplates.odoo)
+* [maintainer-tools](https://github.com/OCA/maintainer-tools)
+
 ## Git
 * https://github.com/PauloGoncalvesBH/treinamento-git
 * https://rogerdudler.github.io/git-guide/index.pt_BR.html
