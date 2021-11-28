@@ -1,5 +1,6 @@
 Onde encontrar informações relevantes sobre o Odoo.
 
+* [OCA Mailing List Brazil](https://odoo-community.org/groups/brazil-12)
 * [Fórum da localização Brasileira](https://groups.google.com/forum/#!forum/openerp-brasil)
 * [Fórum em Inglês - Melhor forma de ajuda do Odoo](https://www.odoo.com/forum/help-1)
 * [Canal do Telegram](https://t.me/odoobrazil)
