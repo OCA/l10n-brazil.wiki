@@ -4,8 +4,8 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 * [O que é a OCA](https://github.com/OCA/odoo-community.org/blob/master/the-association/About-us.rst)
 * [Como Contribuir](https://github.com/OCA/l10n-brazil/blob/12.0/CONTRIBUTING.md)
 * [Contribuindo com o Projeto](Contribuindo-com-o-Projeto)
-* [Buscando informações](Buscando-informações)
 * [CLA - Contributor License Agreement](https://odoo-community.org/page/cla)
+* [Buscando informações](Buscando-informações)
 
 ## Setup do Ambiente de desenvolvimento via GIT
 * [Dependências](https://github.com/OCA/l10n-brazil/wiki/Depend%C3%AAncias-v8-v10)
