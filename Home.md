@@ -7,6 +7,9 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 * [CLA - Contributor License Agreement](https://odoo-community.org/page/cla)
 * [Buscando informações](Buscando-informações)
 
+## Tradução Odoo
+* [Dicionário de Termos](Dicionário-de-Termos)
+
 ## Setup do Ambiente de desenvolvimento via GIT
 * [Dependências](https://github.com/OCA/l10n-brazil/wiki/Depend%C3%AAncias-v8-v10)
 * [Instalar Odoo 8.0 no Ubuntu 14.04 LTS](https://github.com/OCA/l10n-brazil/wiki/Instala%C3%A7%C3%A3o-Odoo-v8-em-Ubuntu-Server-14.04-LTS)
@@ -18,9 +21,6 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 
 ## Setup do Ambiente de desenvolvimente da localização Brasileira (l10n-brazil)
 * [Instalação do Odoo 12.0 com a Localização Brasileira - (wiki não finalizada)](Instalando-o-Odoo-12--com-a-Localização-Brasileira)
-
-## Tradução Odoo
-* [Dicionário de Termos](Dicionário-de-Termos)
 
 ## Ferramentas para Desenvolvedores
 * [bobtemplates](https://github.com/acsone/bobtemplates.odoo)
