@@ -27,6 +27,7 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 * [maintainer-tools](https://github.com/OCA/maintainer-tools)
 
 ## Git
+* http://git-scm.com/docs/gittutorial
 * https://github.com/PauloGoncalvesBH/treinamento-git
 * https://rogerdudler.github.io/git-guide/index.pt_BR.html
 
