@@ -64,7 +64,7 @@ Dependências de build
 ---------------------
 
     sudo apt install libpq-dev gcc build-essential python3-dev libxslt1-dev libldap2-dev libsasl2-dev \
-        libzip-dev libssl-dev libxml2-dev
+        libzip-dev libssl-dev libxml2-dev swig pkg-config libxmlsec1-dev libxml2-dev libxmlsec1-openssl
 
 Conheça as dependências atualizadas da localização verificando os pacotes instalados no travis: https://github.com/OCA/l10n-brazil/blob/12.0/.travis.yml
 
