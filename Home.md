@@ -18,8 +18,9 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 ## Setup do Ambiente de desenvolvimento via TKL
 * [Instalação do Odoo v12](https://www.turnkeylinux.org/updates/new-turnkey-odoo-version-160)
 * [Instalação do Odoo v14](https://www.turnkeylinux.org/updates/new-turnkey-odoo-version-161)
-* Seguir os passos da instalação dos fontes * [Instalação do Odoo através dos fontes no Ubuntu 18.04/20.04 Desktop](instalacao-odoo-ambiente-de-desenvolvimento-fontes-ubuntu-18-04)
-* 
+* Seguir os passos da instalação dos fontes 
+* [Instalação do Odoo através dos fontes no Ubuntu 18.04/20.04 Desktop](instalacao-odoo-ambiente-de-desenvolvimento-fontes-ubuntu-18-04)
+ 
 ## Setup do Ambiente de desenvolvimente da localização Brasileira (l10n-brazil)
 * [Instalação do Odoo 12.0 com a Localização Brasileira - (wiki não finalizada)](Instalando-o-Odoo-12--com-a-Localização-Brasileira)
 
