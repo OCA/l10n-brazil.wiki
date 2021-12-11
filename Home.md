@@ -26,6 +26,7 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 ## Ferramentas para Desenvolvedores
 * [bobtemplates](https://github.com/acsone/bobtemplates.odoo)
 * [maintainer-tools](https://github.com/OCA/maintainer-tools)
+* [pre-commit](https://pre-commit.com)
 
 ## Git
 * http://git-scm.com/docs/gittutorial
