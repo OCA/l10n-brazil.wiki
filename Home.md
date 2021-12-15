@@ -34,6 +34,7 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 * http://git-scm.com/docs/gittutorial
 * https://github.com/PauloGoncalvesBH/treinamento-git
 * https://rogerdudler.github.io/git-guide/index.pt_BR.html
+* https://www.youtube.com/playlist?list=PLh2Y_pKOa4Uf-cUQOVNGlz_GVHx8QYoE6
 
 ## Migração de Versão
 * [Migração para versão 13.0](https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-13.0)
