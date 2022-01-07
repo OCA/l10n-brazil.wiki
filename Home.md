@@ -6,6 +6,7 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 * [Contribuindo com o Projeto](Contribuindo-com-o-Projeto)
 * [CLA - Contributor License Agreement](https://odoo-community.org/page/cla)
 * [Buscando informações](Buscando-informações)
+* [Odoo Guidelines](https://www.odoo.com/documentation/14.0/developer/misc/other/guidelines.html)
 
 ## Tradução Odoo
 * [Dicionário de Termos](Dicionário-de-Termos)
