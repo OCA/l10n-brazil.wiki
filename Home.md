@@ -30,6 +30,7 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 * [maintainer-tools](https://github.com/OCA/maintainer-tools)
 * [pre-commit](https://pre-commit.com)
 * [openupgradelib](https://github.com/OCA/openupgradelib)
+* [pg_activity](https://github.com/julmon/pg_activity)
 
 ## Git
 * http://git-scm.com/docs/gittutorial
