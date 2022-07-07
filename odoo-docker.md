@@ -34,7 +34,7 @@ vamos de docker ...
 
 Execute para inicializar o projeto:
 
-cd  docky-odoo-brasil
+cd odoo-brasil-docky/
 
     docky init
 
