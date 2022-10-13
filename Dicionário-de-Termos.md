@@ -1,9 +1,3 @@
-## Orientações Gerais
-
-**Siglas** não devem ser traduzidas.
-
-## Dicionário de Termos
-
 | Termo Original | Termo Traduzido |
 | -------------- | --------------- |
 | Sale Order   | Pedido de Venda  |
@@ -23,4 +17,23 @@
 | Notes | Observações |
 | Draft | Rascunho |
 | Summary | Resumo |
-| Display Name | Nome exibido |
+| Purchase Order |  Pedido de Compra
+| Purchase Order Line |  Linha do Pedido de Compra
+| Display Name |  Nome Exibido
+| Last Modified on |  Última Modificação em
+| Last Updated by |  Última atualização por
+| Journal Item |  Item de Diário
+| Journal Items |  Itens de Diário
+| Journal Entries |  Lançamentos de Diário
+| Journal Entry |  Lançamento de Diário
+| Entry |  Lançamento
+| Journal |  Diário
+| Label |  Rótulo
+| Matching |  Correspondência
+| Action Needed |  Requer Ação
+| Ticket |  Chamado
+| Amount |  Montante
+| Timesheets |  Apontamentos de horas
+| Timesheet |  Apontamento de horas
+| Timesheet Sheets |  Planilha de horas (planilha de apontamento de horas)
+| Timesheets Sheets |  Planilhas de horas (planilha de apontamento de horas)
