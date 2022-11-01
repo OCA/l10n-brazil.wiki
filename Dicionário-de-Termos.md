@@ -49,4 +49,5 @@
 |log|registro|
 |delete|excluir|
 |Customhouse|Alfândega|
-|Abstract| Sumário| No contexto de Resumo|
+|Abstract| Resumo| No contexto de Substantivo|
+|Abstract| Abstrato| No contexto de Adjetivo|
