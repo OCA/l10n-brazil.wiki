@@ -27,13 +27,26 @@
 | Journal Entries |  Lançamentos de Diário|
 | Journal Entry |  Lançamento de Diário|
 | Entry |  Lançamento|
+|Move|Movimento|
 | Journal |  Diário|
 | Label |  Rótulo|
 | Matching |  Correspondência|
 | Action Needed |  Requer Ação|
 | Ticket |  Chamado|
 | Amount |  Montante|
+|Amount Tax|Total Tributado|
 | Timesheets |  Apontamentos de horas|
 | Timesheet |  Apontamento de horas|
 | Timesheet Sheets |  Planilha de horas | Resumo de planilha de apontamento de horas
 | Timesheets Sheets |  Planilhas de horas | Resumo de planilha de apontamento de horas
+| Wizard| Assistente| |
+| Framework| Estrutura|
+| Tax Framework| Estrutura Tributária|
+|WH|RET|
+|Withholding|Retenção
+|Payment Method|Método de Pagamento|
+|Payment Orders|Ordem de Pagamento|
+|log|registro|
+|delete|excluir|
+|Customhouse|Alfândega|
+|Abstract| Sumário| No contexto de Resumo|
