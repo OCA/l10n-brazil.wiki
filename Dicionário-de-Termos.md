@@ -21,7 +21,7 @@
 | Purchase Order Line |  Linha do Pedido de Compra|
 | Display Name |  Nome Exibido|
 | Last Modified on |  Última Modificação em|
-| Last Updated by |  Última atualização por|
+| Last Updated by |  Última Atualização por|
 | Journal Item |  Item de Diário|
 | Journal Items |  Itens de Diário|
 | Journal Entries |  Lançamentos de Diário|
