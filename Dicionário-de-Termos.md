@@ -19,6 +19,8 @@
 | Summary | Resumo |
 | Purchase Order |  Pedido de Compra|
 | Purchase Order Line |  Linha do Pedido de Compra|
+| Blancket Order | Pedido Guarda-chuva |
+| Blancket Sale Order | Pedido Guarda-chuva de Vendas |
 | Display Name |  Nome Exibido|
 | Last Modified on |  Última Modificação em|
 | Last Updated by |  Última Atualização por|
