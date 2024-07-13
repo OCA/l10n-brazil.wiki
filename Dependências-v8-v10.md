@@ -1,3 +1,6 @@
+⚠ **Atenção**: Este tutorial foi escrito com base na versão v.8.0 e 10.0 do Odoo, datada de janeiro de 2018. Desde então, tanto o Odoo quanto outras ferramentas relacionadas podem ter passado por atualizações e mudanças significativas. Isso pode tornar algumas instruções ou referências obsoletas. Para garantir que você está seguindo as orientações corretas, verifique sempre a documentação mais recente e os anúncios oficiais das ferramentas mencionadas.
+
+
 ```
 apt-get update \
         && apt-get install -y --no-install-recommends \
