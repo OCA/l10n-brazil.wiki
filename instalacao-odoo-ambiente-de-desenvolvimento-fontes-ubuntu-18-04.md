@@ -1,6 +1,8 @@
 Instalação do Odoo
 ==================
 
+> ⚠ **Atenção**: Este tutorial foi escrito com base na versão v.12.0 do Odoo, datada de janeiro de 2020. Desde então, tanto o Odoo quanto outras ferramentas relacionadas podem ter passado por atualizações e mudanças significativas. Isso pode tornar algumas instruções ou referências obsoletas. Para garantir que você está seguindo as orientações corretas, verifique sempre a documentação mais recente e os anúncios oficiais das ferramentas mencionadas.
+
 Pré requisitos:
 ---------------
 
